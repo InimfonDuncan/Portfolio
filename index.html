@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inimfon Samuel Duncan – Portfolio</title>
+<meta name="description" content="Electrical Engineering student, solar energy founder, Savannah Energy Scholarship beneficiary, and Math and Physics tutor.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+:root{--bg:#EEF3F6;--surface:#E1EAF0;--ink:#0F2540;--muted:#4A5F77;--line:#C3D2DE;--sun:#F2B01E;--link:#0B5F73;--ok:#1B7F4B;--no:#B3261E;
+--head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;--body:"Literata",Georgia,serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1A2B;--surface:#14283F;--ink:#E8EEF4;--muted:#9FB2C6;--line:#27405B;--link:#7CD3E6;--ok:#6EDB9F;--no:#FF8A80;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1A2B;--surface:#14283F;--ink:#E8EEF4;--muted:#9FB2C6;--line:#27405B;--link:#7CD3E6;--ok:#6EDB9F;--no:#FF8A80;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:4.5rem;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.7 var(--body)}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav .wrap{display:flex;align-items:center;gap:1rem;height:3.5rem;overflow-x:auto}
+nav b{font:800 1.1rem var(--head);margin-right:auto;white-space:nowrap}
+nav a{font:600 .95rem var(--head);color:var(--muted);text-decoration:none;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+nav button{font:700 .85rem var(--head);background:none;border:2px solid var(--line);color:var(--ink);border-radius:999px;padding:.35rem .8rem;cursor:pointer}
+header{padding:3.5rem 0 1.5rem}
+h1{font-size:clamp(2.6rem,9vw,5.25rem);font-weight:800;letter-spacing:-.035em;max-width:11ch}
+.lede{font-size:1.25rem;max-width:38rem;margin:1.25rem 0 0;color:var(--muted)}
+.card{background:var(--surface);border-radius:20px;overflow:hidden}
+#sky{display:block;width:100%;height:auto;touch-action:none;cursor:grab}
+#sky:active{cursor:grabbing}
+.pad{padding:1rem 1.25rem 1.25rem}
+.cap{font:700 1rem var(--head);margin:0 0 .5rem}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.4rem 1.5rem}
+.ctl label{display:flex;align-items:center;gap:.75rem;font:600 .9rem var(--head)}
+.ctl label span{min-width:6.5rem}
+.ctl input[type=range]{flex:1;accent-color:var(--link);min-height:2.2rem}
+.ctl input[type=checkbox]{width:1.4rem;height:1.4rem;accent-color:var(--link)}
+.btn{font:700 1rem var(--head);background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:.65rem 1.2rem;cursor:pointer}
+.row{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap;margin-top:.75rem}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.75rem;margin-top:1rem}
+.kpi div{background:var(--bg);border-radius:12px;padding:.75rem .9rem}
+.kpi b{display:block;font:800 1.7rem var(--head);letter-spacing:-.02em}
+.kpi span{font-size:.85rem;color:var(--muted)}
+.bar{height:8px;background:var(--line);border-radius:9px;margin-top:.5rem;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--sun);width:0;transition:width .15s}
+.note{font-size:.9rem;color:var(--muted);margin:.9rem 0 0}
+.chart{width:100%;height:auto;display:block;margin-top:.75rem}
+.chart text,#sky text{fill:var(--muted);font:600 11px var(--head)}
+section{padding:4rem 0 0}
+h2{font-size:clamp(1.8rem,5vw,2.5rem);font-weight:800;letter-spacing:-.02em;margin-bottom:1.25rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1.25rem}
+.stats div{border-left:4px solid var(--sun);padding-left:.9rem}
+.stats b{display:block;font:800 2.4rem var(--head);letter-spacing:-.03em;line-height:1}
+.stats span{color:var(--muted);font-size:.95rem}
+details{border-top:1px solid var(--line);padding:1rem 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;gap:1rem;cursor:pointer;list-style:none;font:700 1.25rem var(--head)}
+summary::-webkit-details-marker{display:none}
+summary small{font:600 .9rem var(--head);color:var(--muted);white-space:nowrap;padding-top:.3rem}
+summary::after{content:"+";font:700 1.5rem var(--head);color:var(--link);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.6rem 0 0;max-width:42rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.badge{background:var(--ink);color:var(--bg);border-radius:20px;padding:1.5rem}
+.badge b{font:800 1.5rem var(--head);display:block;margin-bottom:.4rem}
+.badge p{margin:0;opacity:.9}
+.st{display:flex;gap:.8rem;width:100%;text-align:left;font:400 1rem/1.5 var(--body);color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:.7rem .9rem;margin-top:.5rem;cursor:pointer}
+.st b{font-family:var(--head);color:var(--muted)}
+.st:disabled{cursor:default}
+.st.ok{border-color:var(--ok)}.st.no{border-color:var(--no)}
+#qe{min-height:3.2rem;margin:.9rem 0 0}
+footer{padding:4rem 0 5rem}
+.contact{display:flex;flex-wrap:wrap;gap:.75rem}
+.contact a,.contact button{font:700 1rem var(--head);padding:.7rem 1.1rem;border-radius:999px;border:2px solid var(--ink);color:var(--ink);background:none;text-decoration:none;cursor:pointer}
+.contact a.main{background:var(--ink);color:var(--bg)}
+@media (max-width:42rem){.two{grid-template-columns:1fr}header{padding-top:2.5rem}nav a{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Inimfon S. Duncan</b><a href="#sim">Simulator</a><a href="#exp">Experience</a><a href="#edu">Education</a><a href="#try">Try it</a><a href="#contact">Contact</a><button id="mode" type="button">Light / Dark</button></div></nav>
+<div class="wrap">
+<header>
+  <h1>Inimfon Samuel Duncan</h1>
+  <p class="lede">Third-year Electrical Engineering student and Savannah Energy Scholarship beneficiary. I’m building a solar energy company, tutoring Math and Physics, and looking for AI training and evaluation work where careful reasoning counts.</p>
+</header>
+
+<main>
+<div class="card" id="sim">
+  <svg id="sky" viewBox="0 0 600 240" role="img" aria-label="A sun you can drag across the sky above a solar panel">
+    <defs><linearGradient id="gk" x1="0" y1="0" x2="0" y2="1"><stop id="g1" offset="0"/><stop id="g2" offset="1"/></linearGradient>
+    <radialGradient id="gl"><stop offset="0" stop-color="#FFD66B" stop-opacity=".9"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+    <rect width="600" height="240" fill="url(#gk)"/>
+    <g id="sg"><circle r="46" fill="url(#gl)"/><circle r="15" fill="#FFD04A"/></g>
+    <polygon id="beam" fill="#FFE08A" opacity="0"/>
+    <g id="cl" fill="#fff"><g transform="translate(110 70)"><ellipse rx="44" ry="14"/><ellipse cx="22" cy="-9" rx="26" ry="14"/></g><g transform="translate(420 48)"><ellipse rx="50" ry="15"/><ellipse cx="-20" cy="-10" rx="28" ry="14"/></g><g transform="translate(300 110)"><ellipse rx="40" ry="12"/><ellipse cx="14" cy="-8" rx="22" ry="12"/></g></g>
+    <path d="M0 205 Q150 185 300 205 T600 200 V240 H0Z" fill="#17324A"/>
+    <line x1="300" y1="190" x2="300" y2="212" stroke="#8FA6B8" stroke-width="5"/>
+    <line id="pan" stroke="#1B6FA8" stroke-width="11" stroke-linecap="round"/>
+    <line id="pah" stroke="#BFE3F5" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+    <text x="10" y="232" style="fill:#9FB2C6">Drag the sun, or use the sliders</text>
+  </svg>
+  <div class="pad">
+    <p class="cap">Energy Solutions: solar panel simulator</p>
+    <div class="ctl">
+      <label for="tm"><span id="tt">10:30 am</span><input id="tm" type="range" min="6" max="18" step="any" value="10.5" aria-label="Time of day"></label>
+      <label for="tl"><span>Tilt <b id="tv"></b></span><input id="tl" type="range" min="-60" max="60" step="5" value="0"></label>
+      <label for="cd"><span>Cloud cover</span><input id="cd" type="range" min="0" max="100" value="10"></label>
+      <label for="trk"><span>Track the sun</span><input id="trk" type="checkbox"></label>
+    </div>
+    <div class="row"><button class="btn" id="play" type="button">Play the day</button></div>
+    <div class="kpi">
+      <div><b id="kw">0 W</b><span>power right now (max 400 W)</span><div class="bar"><i id="kb"></i></div></div>
+      <div><b id="ke">0</b><span>Wh produced today</span></div>
+      <div><b id="kg">0%</b><span>extra from tracking</span></div>
+      <div><b id="kp">0</b><span>phone charges a day</span></div>
+    </div>
+    <svg class="chart" viewBox="0 0 600 120" role="img" aria-label="Power output across the day, fixed panel versus tracking panel">
+      <line x1="0" y1="95" x2="600" y2="95" stroke="var(--line)" stroke-width="1.5"/>
+      <path id="cf" fill="none" stroke="var(--link)" stroke-width="3.5" stroke-linejoin="round"/>
+      <path id="ct" fill="none" stroke="var(--sun)" stroke-width="3" stroke-dasharray="6 5"/>
+      <circle id="dt" r="7" fill="var(--sun)" stroke="var(--ink)" stroke-width="2"/>
+      <text x="0" y="112">6 am</text><text x="300" y="112" text-anchor="middle">noon</text><text x="600" y="112" text-anchor="end">6 pm</text>
+      <text x="4" y="12">Solid: your panel setting. Dashed: sun-tracking.</text>
+    </svg>
+    <p class="note">Simplified model: one 400 W panel, east–west tilt, air-mass losses, a phone charge taken as 15 Wh.</p>
+  </div>
+</div>
+
+<section id="stats"><div class="stats">
+  <div><b data-to="4.29" data-d="2">4.29</b><span>CGPA out of 5.0</span></div>
+  <div><b data-to="1800" data-d="0">1800</b><span>chess Elo</span></div>
+  <div><b>Scholar</b><span>Savannah Energy Scholarship beneficiary</span></div>
+  <div><b data-to="2" data-d="0">2</b><span>languages: English and Ibibio</span></div>
+</div></section>
+
+<section id="exp"><h2>Experience</h2>
+  <details open><summary>Founder, Energy Solutions <small>Present</small></summary><p>I’m building a solar energy venture from the ground up, using electrical engineering, physics, and quantitative analysis on real energy problems. The simulator above is the kind of tool I use to think about them.</p></details>
+  <details><summary>Intern, Savannah Energy <small>Sept 2026 – Present</small></summary><p>Hands-on exposure to energy-sector operations and engineering practice.</p></details>
+  <details><summary>Math and Physics Tutor <small>2025 – Present</small></summary><p>I tutor freshman students, breaking hard topics into clear, logical steps and checking each step for correctness.</p></details>
+  <details><summary>Volunteer, Bramble <small>Volunteer</small></summary><p>Contributed to team initiatives with reliability and strong interpersonal skills.</p></details>
+</section>
+
+<section id="edu"><h2>Education</h2><div class="two">
+  <div><h3>B.Eng. Electrical Engineering</h3><p>University of Uyo, Nigeria. CGPA 4.29 / 5.0. Expected graduation 2029.</p><p>I’ve earned multiple certificates from workshops and skill-acquisition programs hosted by the Savannah Energy Group.</p></div>
+  <div class="badge"><b>Savannah Energy Scholarship</b><p>Beneficiary of the Savannah Energy Scholarship, with training workshops and certificates earned along the way.</p></div>
+</div></section>
+
+<section id="try"><h2>Spot the mistake</h2>
+  <div class="card pad"><p class="cap" id="qq"></p><div id="qs"></div><p id="qe"></p><div class="row"><button class="btn" id="qn" type="button">Next problem</button></div>
+  <p class="note">This is how I check reasoning: read each step, then find the one that breaks the logic.</p></div>
+</section>
+</main>
+
+<footer id="contact">
+  <h2>Get in touch</h2>
+  <div class="contact">
+    <a class="main" href="mailto:inimfonsamuelduncan@gmail.com">Email me</a>
+    <a href="tel:+2349068167447">+234 906 816 7447</a>
+    <button id="cp" type="button">Copy email</button>
+  </div>
+  <p class="note">Open to AI training and evaluation roles, and any work that needs strong math and physics.</p>
+</footer>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},P=400,PI=Math.PI;
+var tm=$('tm'),tl=$('tl'),cd=$('cd'),trk=$('trk'),sky=$('sky');
+function ang(h){return PI*(h-6)/12}
+function atten(a){var s=Math.sin(a);return s<=0?0:Math.pow(.7,Math.pow(Math.min(1/s,38),.678))/.7}
+function pw(h,t,c){var a=ang(h);return a<=0||a>=PI?0:P*Math.max(0,Math.sin(a-t))*atten(a)*(1-.75*c)}
+function day(f,c){var e=0;for(var h=6.05;h<18;h+=.1)e+=pw(h,f(h),c)*.1;return e}
+function mix(a,b,k){var r='#';for(var i=1;i<7;i+=2){var x=parseInt(a.substr(i,2),16),y=parseInt(b.substr(i,2),16),v=Math.round(x+(y-x)*k).toString(16);r+=v.length<2?'0'+v:v}return r}
+function fmt(h){var H=Math.floor(h),M=Math.round((h-H)*60);if(M===60){H++;M=0}return(H%12||12)+':'+(M<10?'0':'')+M+(H>=12?' pm':' am')}
+function draw(){
+  var h=+tm.value,tr=trk.checked,td=+tl.value,c=cd.value/100,al=ang(h),fx=td*PI/180,t=tr?al-PI/2:fx,k=Math.pow(Math.sin(al),.5);
+  tl.disabled=tr;$('tv').textContent=tr?'(auto)':td+'\u00b0';$('tt').textContent=fmt(h);
+  $('g1').setAttribute('stop-color',mix('#2B3A67','#3E8FD8',k));$('g2').setAttribute('stop-color',mix('#F2994A','#BFE3F5',k));
+  var sx=300-260*Math.cos(al),sy=205-175*Math.sin(al);
+  $('sg').setAttribute('transform','translate('+sx.toFixed(1)+' '+sy.toFixed(1)+')');
+  $('cl').setAttribute('opacity',(c*.95).toFixed(2));
+  var dx=Math.cos(t)*55,dy=Math.sin(t)*55,x1=300-dx,y1=190-dy,x2=300+dx,y2=190+dy,p=pw(h,t,c),f=p/P;
+  [['pan'],['pah']].forEach(function(n,i){var e=$(n[0]),o=i?5:0;e.setAttribute('x1',x1);e.setAttribute('y1',y1-o*Math.cos(t));e.setAttribute('x2',x2);e.setAttribute('y2',y2-o*Math.cos(t))});
+  var b=$('beam');b.setAttribute('points',(sx-7)+','+sy+' '+(sx+7)+','+sy+' '+x2+','+y2+' '+x1+','+y1);b.setAttribute('opacity',(f*.45).toFixed(2));
+  var df='',dt='';
+  for(var i=0;i<=120;i++){var hh=6+i*.1;df+=(i?'L':'M')+i*5+' '+(95-pw(hh,fx,c)/P*80).toFixed(1);dt+=(i?'L':'M')+i*5+' '+(95-pw(hh,ang(hh)-PI/2,c)/P*80).toFixed(1)}
+  $('cf').setAttribute('d',df);$('ct').setAttribute('d',dt);
+  $('dt').setAttribute('cx',(h-6)*50);$('dt').setAttribute('cy',(95-f*80).toFixed(1));
+  var a=day(function(){return fx},c),bb=day(function(x){return ang(x)-PI/2},c),cur=tr?bb:a;
+  $('kw').textContent=Math.round(p)+' W';$('kb').style.width=(f*100)+'%';
+  $('ke').textContent=Math.round(cur).toLocaleString();$('kg').textContent=(a>0?Math.round((bb/a-1)*100):0)+'%';$('kp').textContent=(cur/15).toFixed(1);
+}
+tm.oninput=tl.oninput=cd.oninput=trk.onchange=draw;
+var raf=0,last=0;
+function stop(){if(raf){cancelAnimationFrame(raf);raf=0;last=0;$('play').textContent='Play the day'}}
+function step(ts){if(!last)last=ts;var v=+tm.value+(ts-last)/800;last=ts;if(v>18)v=6;tm.value=v;draw();raf=requestAnimationFrame(step)}
+$('play').onclick=function(){if(raf){stop()}else{raf=requestAnimationFrame(step);this.textContent='Pause'}};
+function pt(e){var r=sky.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*600,y=(e.clientY-r.top)/r.height*240,a=Math.atan2((205-y)/175,(300-x)/260);if(a<0)a=a<-PI/2?PI:0;tm.value=6+12*a/PI;draw()}
+var dr=0;
+sky.addEventListener('pointerdown',function(e){dr=1;stop();sky.setPointerCapture(e.pointerId);pt(e)});
+sky.addEventListener('pointermove',function(e){if(dr)pt(e)});
+sky.addEventListener('pointerup',function(){dr=0});
+draw();
+$('mode').onclick=function(){var d=document.documentElement,dk=d.dataset.theme?d.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;d.dataset.theme=dk?'light':'dark'};
+$('cp').onclick=function(){var b=this;try{navigator.clipboard.writeText('inimfonsamuelduncan@gmail.com');b.textContent='Copied'}catch(e){b.textContent='inimfonsamuelduncan@gmail.com'}setTimeout(function(){b.textContent='Copy email'},2200)};
+var els=document.querySelectorAll('[data-to]'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if('IntersectionObserver' in window&&!rm){var io=new IntersectionObserver(function(en){en.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var el=e.target,to=+el.dataset.to,d=+el.dataset.d,s=performance.now();(function f(n){var k=Math.min((n-s)/1200,1);el.textContent=(to*(1-Math.pow(1-k,3))).toFixed(d);if(k<1)requestAnimationFrame(f)})(s)})},{threshold:.6});els.forEach(function(el){io.observe(el)})}
+var Q=[{q:'A car travels 150 km in 2.5 hours. Find its average speed.',s:['Average speed = distance ÷ time','Speed = 150 ÷ 2.5','Speed = 150 × 2.5 = 375','So the average speed is 375 km/h'],w:2,e:'Dividing by 2.5 is not the same as multiplying by it. 150 ÷ 2.5 = 60 km/h.'},
+{q:'A 2 kg mass falls from rest for 3 s (g = 10 m/s²). Find its speed.',s:['v = u + g·t','u = 0, so v = 10 × 3','v = 30 m/s','Mass matters here, so v = 30 × 2 = 60 m/s'],w:3,e:'In free fall, speed does not depend on mass. The answer is 30 m/s.'},
+{q:'Two 6 Ω resistors are connected in parallel. Find the equivalent resistance.',s:['1/R = 1/6 + 1/6','1/R = 2/6','R = 2/6 = 0.33 Ω','Check: R should be less than 6 Ω'],w:2,e:'1/R = 2/6 means R = 6/2 = 3 Ω. The step forgot to invert the fraction.'}],qi=0;
+function showQ(){var o=Q[qi],h='';$('qq').textContent=o.q;o.s.forEach(function(s,i){h+='<button class="st" type="button" data-i="'+i+'"><b>'+(i+1)+'</b><span>'+s+'</span></button>'});$('qs').innerHTML=h;$('qe').textContent='Which step contains the mistake? Tap it.'}
+$('qs').onclick=function(e){var b=e.target.closest('.st');if(!b||b.disabled)return;var o=Q[qi],i=+b.dataset.i;[].forEach.call(this.children,function(x,j){x.disabled=true;if(j===o.w)x.classList.add('ok')});if(i!==o.w)b.classList.add('no');$('qe').textContent=(i===o.w?'Correct. ':'Not quite. The mistake is in step '+(o.w+1)+'. ')+o.e};
+$('qn').onclick=function(){qi=(qi+1)%Q.length;showQ()};
+showQ();
+})();
+</script>
+</body>
+</html>
